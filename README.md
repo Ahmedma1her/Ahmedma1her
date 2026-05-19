@@ -2,8 +2,10 @@
 <!-- 🚀 AHMED MAHER | Full-Stack MERN Developer 🚀 -->
 <!-- ============================================= -->
 
+![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=Ahmedma1her) <!-- Visitors Counter -->
+
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=34&duration=2800&pause=900&color=008080&center=true&vCenter=true&width=900&lines=Hi+I'm+Ahmed+Maher+👋;Full-Stack+MERN+Developer;Loves+JavaScript,+React,+Node.js;Testing+Automation+%26+DevOps+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=34&duration=2800&pause=900&color=008080&center=true&vCenter=true&width=900&lines=Hi+I'm+Ahmed+Maher+👋;Full-Stack+MERN+Developer;Welcome+to+my+GitHub+Profile!" alt="Typing SVG" />
 </h1>
 
 ---
@@ -61,8 +63,12 @@
 ---
 
 ## 📫 Connect With Me
+
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201004718662)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmedma1her@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ahmed-m-salama1/)
 
 ---
 
 ⭐ Always learning, always building
+
