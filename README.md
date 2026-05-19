@@ -1,8 +1,10 @@
-# Hi 👋 I'm Ahmed Maher
+<!-- ============================================= -->
+<!-- 🚀 AHMED MAHER | Full-Stack MERN Developer 🚀 -->
+<!-- ============================================= -->
 
-## 🚀 Full-Stack Developer (MERN Stack)
-
-Building scalable web applications with a focus on clean architecture, performance, and maintainability.
+<h1 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=34&duration=2800&pause=900&color=008080&center=true&vCenter=true&width=900&lines=Hi+I'm+Ahmed+Maher+👋;Full-Stack+MERN+Developer;Loves+JavaScript,+React,+Node.js;Testing+Automation+%26+DevOps+Enthusiast" alt="Typing SVG" />
+</h1>
 
 ---
 
