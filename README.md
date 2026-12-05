@@ -54,7 +54,6 @@ Full-Stack MERN Developer
 ## 📂 Featured Projects
 
 - **[Crochem Website](https://www.crochem-egypt.com/en)**
-- **[LawBridge](https://github.com/Ahmedma1her/LawBridge)**
 - Mini Headless CMS (Capstone Project)
 - Full Stack Web Applications
 
@@ -63,7 +62,6 @@ Full-Stack MERN Developer
 ## 📊 GitHub Stats
 
 ![GitHub Followers](https://img.shields.io/github/followers/Ahmedma1her?style=for-the-badge&label=Followers&color=0969da)
-![GitHub Repositories](https://img.shields.io/github/repos/Ahmedma1her?style=for-the-badge&label=Repositories&color=0969da)
 
 ---
 
