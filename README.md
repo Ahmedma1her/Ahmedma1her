@@ -17,8 +17,8 @@ Full-Stack MERN Developer
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
 ### 🔧 Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotnodenextjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 
 ### 🗄️ Database
@@ -53,22 +53,24 @@ Full-Stack MERN Developer
 
 ## 📂 Featured Projects
 
+- **[Crochem Website](https://github.com/Ahmedma1her/Crochem)**
+- **[LawBridge](https://github.com/Ahmedma1her/LawBridge)**
 - Mini Headless CMS (Capstone Project)
 - Full Stack Web Applications
-- More projects coming soon...
 
 ---
 
 ## 📊 GitHub Stats
 
-![Ahmed's GitHub stats](https://github-readme-stats.vercel.app/api?username=Ahmedma1her&show_icons=true&cache_seconds=86400)
+![GitHub Followers](https://img.shields.io/github/followers/Ahmedma1her?style=for-the-badge&label=Followers&color=0969da)
+![GitHub Repositories](https://img.shields.io/github/repos/Ahmedma1her?style=for-the-badge&label=Repositories&color=0969da)
 
 ---
 
 ## 📫 Connect With Me
 
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201004718662)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmedma1her@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-D14830?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmedma1her@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ahmed-m-salama1/)
 
 ---
